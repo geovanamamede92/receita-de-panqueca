@@ -1,0 +1,43 @@
+body{
+    font-family:Arial, Helvetica, sans-serif
+    background-color #f7efe2;
+    margin:0;
+}
+nav{
+    background-color:#c7772f;
+    padding:15px;
+}
+nav h2{
+    display:inline;
+    color:white;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+main{
+    width:700px;
+    margin:20px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+header{
+    text-align:center;
+}
+li{
+    margin:10px 0;
+    cursor:pointer;
+}
+li:hover{
+    color:brown;
+}
+concluido{
+    text-decoration:line-through;
+    color:gray;
+}
+footer{
+    text-align:center;
+    padding:15px;
+}
